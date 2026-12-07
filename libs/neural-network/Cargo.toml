@@ -10,4 +10,4 @@ rand = "0.10.2"
 
 [dev-dependencies]
 rand_chacha = "0.10.0"
-approx = "0.5.1"
+approx = "0.7.0"
